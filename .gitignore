@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+.idea/
+*.iml
+shoplite/.github/modernize/
+
+# Лаб 6: локал туршилтын файлууд (FCM токен, service account түлхүүр)
+fcm_token.txt
+*-firebase-adminsdk-*.json
+service-account*.json
+
+# Локал шалгалтын хавтас
+screenshots/_check*/

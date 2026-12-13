@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193205630349",
+    "project_id": "shoplite-baasanbat",
+    "storage_bucket": "shoplite-baasanbat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193205630349:android:355c0545c82a7954b939c4",
+        "android_client_info": {
+          "package_name": "mn.edu.student.shoplite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhTC4bzJq0jHHjC96BgGajaq1Xq_-yKy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
