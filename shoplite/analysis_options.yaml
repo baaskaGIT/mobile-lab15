@@ -18,6 +18,11 @@ analyzer:
     - windows/**
     - macos/**
     - linux/**
+  errors:
+    # Flutter 3.50: package:flutter/material.dart → package:material_ui шилжилт.
+    # Багшийн lab4–6 тест material.dart ашигладаг (өөрчилж болохгүй) тул энэ
+    # мэдээллийг нуув. Апп 3.47–3.50 аль алинд нь ажиллана.
+    deprecated_member_use: ignore
 
 linter:
   # The lint rules applied to this project can be customized in the
